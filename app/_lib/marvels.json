@@ -1,0 +1,2346 @@
+{
+  "meta": {
+    "title": "Marvel Master List",
+    "date": "Dec 3, 2026",
+    "author": "Prabal Bhandary",
+    "total": 246,
+    "upcoming": 10,
+    "categories": 17,
+    "source": "all_marvels.txt"
+  },
+  "categories": [
+    {
+      "id": "mcu-movies",
+      "name": "MCU Movies",
+      "kind": "movie",
+      "items": [
+        {
+          "id": "mcu-movies-001",
+          "title": "Iron Man",
+          "years": "2008",
+          "year": 2008,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "mcu-movies-002",
+          "title": "The Incredible Hulk",
+          "years": "2008",
+          "year": 2008,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "mcu-movies-003",
+          "title": "Iron Man 2",
+          "years": "2010",
+          "year": 2010,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "mcu-movies-004",
+          "title": "Thor",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "mcu-movies-005",
+          "title": "Captain America: The First Avenger",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "mcu-movies-006",
+          "title": "The Avengers",
+          "years": "2012",
+          "year": 2012,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "mcu-movies-007",
+          "title": "Iron Man 3",
+          "years": "2013",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "mcu-movies-008",
+          "title": "Thor: The Dark World",
+          "years": "2013",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "mcu-movies-009",
+          "title": "Captain America: The Winter Soldier",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "mcu-movies-010",
+          "title": "Guardians of the Galaxy",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "mcu-movies-011",
+          "title": "Avengers: Age of Ultron",
+          "years": "2015",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "mcu-movies-012",
+          "title": "Ant-Man",
+          "years": "2015",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "mcu-movies-013",
+          "title": "Captain America: Civil War",
+          "years": "2016",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        },
+        {
+          "id": "mcu-movies-014",
+          "title": "Doctor Strange",
+          "years": "2016",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 14
+        },
+        {
+          "id": "mcu-movies-015",
+          "title": "Guardians of the Galaxy Vol. 2",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 15
+        },
+        {
+          "id": "mcu-movies-016",
+          "title": "Spider-Man: Homecoming",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 16
+        },
+        {
+          "id": "mcu-movies-017",
+          "title": "Thor: Ragnarok",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 17
+        },
+        {
+          "id": "mcu-movies-018",
+          "title": "Black Panther",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 18
+        },
+        {
+          "id": "mcu-movies-019",
+          "title": "Avengers: Infinity War",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 19
+        },
+        {
+          "id": "mcu-movies-020",
+          "title": "Ant-Man and the Wasp",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 20
+        },
+        {
+          "id": "mcu-movies-021",
+          "title": "Captain Marvel",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 21
+        },
+        {
+          "id": "mcu-movies-022",
+          "title": "Avengers: Endgame",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 22
+        },
+        {
+          "id": "mcu-movies-023",
+          "title": "Spider-Man: Far From Home",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 23
+        },
+        {
+          "id": "mcu-movies-024",
+          "title": "Black Widow",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 24
+        },
+        {
+          "id": "mcu-movies-025",
+          "title": "Shang-Chi and the Legend of the Ten Rings",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 25
+        },
+        {
+          "id": "mcu-movies-026",
+          "title": "Eternals",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 26
+        },
+        {
+          "id": "mcu-movies-027",
+          "title": "Spider-Man: No Way Home",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 27
+        },
+        {
+          "id": "mcu-movies-028",
+          "title": "Doctor Strange in the Multiverse of Madness",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 28
+        },
+        {
+          "id": "mcu-movies-029",
+          "title": "Thor: Love and Thunder",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 29
+        },
+        {
+          "id": "mcu-movies-030",
+          "title": "Black Panther: Wakanda Forever",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 30
+        },
+        {
+          "id": "mcu-movies-031",
+          "title": "Ant-Man and the Wasp: Quantumania",
+          "years": "2023",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 31
+        },
+        {
+          "id": "mcu-movies-032",
+          "title": "Guardians of the Galaxy Vol. 3",
+          "years": "2023",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 32
+        },
+        {
+          "id": "mcu-movies-033",
+          "title": "The Marvels",
+          "years": "2023",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 33
+        },
+        {
+          "id": "mcu-movies-034",
+          "title": "Deadpool & Wolverine",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 34
+        },
+        {
+          "id": "mcu-movies-035",
+          "title": "Captain America: Brave New World",
+          "years": "2025",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 35
+        },
+        {
+          "id": "mcu-movies-036",
+          "title": "Thunderbolts*",
+          "years": "2025",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 36
+        },
+        {
+          "id": "mcu-movies-037",
+          "title": "The Fantastic Four: First Steps",
+          "years": "2025",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 37
+        },
+        {
+          "id": "mcu-movies-038",
+          "title": "Spider-Man: Brand New Day",
+          "years": "2026",
+          "year": 2026,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 38
+        },
+        {
+          "id": "mcu-movies-039",
+          "title": "Avengers: Doomsday",
+          "years": "2026",
+          "year": 2026,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 39
+        },
+        {
+          "id": "mcu-movies-040",
+          "title": "Avengers: Secret Wars",
+          "years": "2027",
+          "year": 2027,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 40
+        }
+      ]
+    },
+    {
+      "id": "mcu-live-action-series",
+      "name": "MCU Live-Action Series",
+      "kind": "series",
+      "items": [
+        {
+          "id": "mcu-live-action-series-001",
+          "title": "WandaVision",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "mcu-live-action-series-002",
+          "title": "The Falcon and the Winter Soldier",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "mcu-live-action-series-003",
+          "title": "Loki S1",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "mcu-live-action-series-004",
+          "title": "Hawkeye",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "mcu-live-action-series-005",
+          "title": "Moon Knight",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "mcu-live-action-series-006",
+          "title": "Ms. Marvel",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "mcu-live-action-series-007",
+          "title": "She-Hulk: Attorney at Law",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "mcu-live-action-series-008",
+          "title": "Secret Invasion",
+          "years": "2023",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "mcu-live-action-series-009",
+          "title": "Loki S2",
+          "years": "2023",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "mcu-live-action-series-010",
+          "title": "Echo",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "mcu-live-action-series-011",
+          "title": "Agatha All Along",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "mcu-live-action-series-012",
+          "title": "Daredevil: Born Again S1",
+          "years": "2025",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "mcu-live-action-series-013",
+          "title": "Ironheart",
+          "years": "2025",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        },
+        {
+          "id": "mcu-live-action-series-014",
+          "title": "Wonder Man",
+          "years": "2026",
+          "year": 2026,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 14
+        },
+        {
+          "id": "mcu-live-action-series-015",
+          "title": "Daredevil: Born Again S2",
+          "years": "2026",
+          "year": 2026,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 15
+        },
+        {
+          "id": "mcu-live-action-series-016",
+          "title": "VisionQuest",
+          "years": "2026",
+          "year": 2026,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 16
+        }
+      ]
+    },
+    {
+      "id": "mcu-animation-and-specials",
+      "name": "MCU Animation and Specials",
+      "kind": "special",
+      "items": [
+        {
+          "id": "mcu-animation-and-specials-001",
+          "title": "What If...?",
+          "years": "2021–2024",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "mcu-animation-and-specials-002",
+          "title": "I Am Groot",
+          "years": "2022–2023",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "mcu-animation-and-specials-003",
+          "title": "Your Friendly Neighborhood Spider-Man",
+          "years": "2025–",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": true,
+          "order": 3
+        },
+        {
+          "id": "mcu-animation-and-specials-004",
+          "title": "Eyes of Wakanda",
+          "years": "2025",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "mcu-animation-and-specials-005",
+          "title": "Marvel Zombies",
+          "years": "2025–",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": true,
+          "order": 5
+        },
+        {
+          "id": "mcu-animation-and-specials-006",
+          "title": "Werewolf by Night",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "mcu-animation-and-specials-007",
+          "title": "The Guardians of the Galaxy Holiday Special",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "mcu-animation-and-specials-008",
+          "title": "The Punisher: One Last Kill",
+          "years": "2026",
+          "year": 2026,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "sony",
+      "name": "Sony",
+      "kind": "mixed",
+      "items": [
+        {
+          "id": "sony-001",
+          "title": "Spider-Man",
+          "years": "2002",
+          "year": 2002,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "sony-002",
+          "title": "Spider-Man 2",
+          "years": "2004",
+          "year": 2004,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "sony-003",
+          "title": "Spider-Man 3",
+          "years": "2007",
+          "year": 2007,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "sony-004",
+          "title": "The Amazing Spider-Man",
+          "years": "2012",
+          "year": 2012,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "sony-005",
+          "title": "The Amazing Spider-Man 2",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "sony-006",
+          "title": "Venom",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "sony-007",
+          "title": "Venom: Let There Be Carnage",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "sony-008",
+          "title": "Morbius",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "sony-009",
+          "title": "Madame Web",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "sony-010",
+          "title": "Venom: The Last Dance",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "sony-011",
+          "title": "Kraven the Hunter",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "sony-012",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "sony-013",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "years": "2023",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        },
+        {
+          "id": "sony-014",
+          "title": "Spider-Man: Beyond the Spider-Verse",
+          "years": "2027",
+          "year": 2027,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 14
+        },
+        {
+          "id": "sony-015",
+          "title": "Spider-Ham: Caught in a Ham",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 15
+        },
+        {
+          "id": "sony-016",
+          "title": "The Spider Within: A Spider-Verse Story",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 16
+        },
+        {
+          "id": "sony-017",
+          "title": "Spider-Noir",
+          "years": "2026",
+          "year": 2026,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 17
+        }
+      ]
+    },
+    {
+      "id": "20th-century-fox",
+      "name": "20th Century Fox",
+      "kind": "mixed",
+      "items": [
+        {
+          "id": "20th-century-fox-001",
+          "title": "X-Men",
+          "years": "2000",
+          "year": 2000,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "20th-century-fox-002",
+          "title": "X2: X-Men United",
+          "years": "2003",
+          "year": 2003,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "20th-century-fox-003",
+          "title": "X-Men: The Last Stand",
+          "years": "2006",
+          "year": 2006,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "20th-century-fox-004",
+          "title": "X-Men Origins: Wolverine",
+          "years": "2009",
+          "year": 2009,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "20th-century-fox-005",
+          "title": "X-Men: First Class",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "20th-century-fox-006",
+          "title": "The Wolverine",
+          "years": "2013",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "20th-century-fox-007",
+          "title": "X-Men: Days of Future Past",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "20th-century-fox-008",
+          "title": "X-Men: Apocalypse",
+          "years": "2016",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "20th-century-fox-009",
+          "title": "Logan",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "20th-century-fox-010",
+          "title": "Dark Phoenix",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "20th-century-fox-011",
+          "title": "The New Mutants",
+          "years": "2020",
+          "year": 2020,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "20th-century-fox-012",
+          "title": "Deadpool",
+          "years": "2016",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "20th-century-fox-013",
+          "title": "Deadpool 2",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        },
+        {
+          "id": "20th-century-fox-014",
+          "title": "Fantastic Four",
+          "years": "2005",
+          "year": 2005,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 14
+        },
+        {
+          "id": "20th-century-fox-015",
+          "title": "Fantastic Four: Rise of the Silver Surfer",
+          "years": "2007",
+          "year": 2007,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 15
+        },
+        {
+          "id": "20th-century-fox-016",
+          "title": "Fantastic Four",
+          "years": "2015",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 16
+        },
+        {
+          "id": "20th-century-fox-017",
+          "title": "Daredevil",
+          "years": "2003",
+          "year": 2003,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 17
+        },
+        {
+          "id": "20th-century-fox-018",
+          "title": "Elektra",
+          "years": "2005",
+          "year": 2005,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 18
+        },
+        {
+          "id": "20th-century-fox-019",
+          "title": "Legion",
+          "years": "2017–2019",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 19
+        },
+        {
+          "id": "20th-century-fox-020",
+          "title": "The Gifted",
+          "years": "2017–2019",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 20
+        }
+      ]
+    },
+    {
+      "id": "other-live-action-movies",
+      "name": "Other Live-Action Movies",
+      "kind": "movie",
+      "items": [
+        {
+          "id": "other-live-action-movies-001",
+          "title": "Captain America",
+          "years": "1944",
+          "year": 1944,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "other-live-action-movies-002",
+          "title": "Howard the Duck",
+          "years": "1986",
+          "year": 1986,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "other-live-action-movies-003",
+          "title": "The Punisher",
+          "years": "1989",
+          "year": 1989,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "other-live-action-movies-004",
+          "title": "Captain America",
+          "years": "1990",
+          "year": 1990,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "other-live-action-movies-005",
+          "title": "Blade",
+          "years": "1998",
+          "year": 1998,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "other-live-action-movies-006",
+          "title": "Blade II",
+          "years": "2002",
+          "year": 2002,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "other-live-action-movies-007",
+          "title": "Hulk",
+          "years": "2003",
+          "year": 2003,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "other-live-action-movies-008",
+          "title": "The Punisher",
+          "years": "2004",
+          "year": 2004,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "other-live-action-movies-009",
+          "title": "Blade: Trinity",
+          "years": "2004",
+          "year": 2004,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "other-live-action-movies-010",
+          "title": "Man-Thing",
+          "years": "2005",
+          "year": 2005,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "other-live-action-movies-011",
+          "title": "Ghost Rider",
+          "years": "2007",
+          "year": 2007,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "other-live-action-movies-012",
+          "title": "Punisher: War Zone",
+          "years": "2008",
+          "year": 2008,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "other-live-action-movies-013",
+          "title": "Ghost Rider: Spirit of Vengeance",
+          "years": "2012",
+          "year": 2012,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        }
+      ]
+    },
+    {
+      "id": "other-live-action-series",
+      "name": "Other Live-Action Series",
+      "kind": "series",
+      "items": [
+        {
+          "id": "other-live-action-series-001",
+          "title": "Spidey Super Stories",
+          "years": "1974–1977",
+          "year": 1974,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "other-live-action-series-002",
+          "title": "The Amazing Spider-Man",
+          "years": "1977–1979",
+          "year": 1977,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "other-live-action-series-003",
+          "title": "The Incredible Hulk",
+          "years": "1977–1982",
+          "year": 1977,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "other-live-action-series-004",
+          "title": "Spider-Man, Japanese series",
+          "years": "1978–1979",
+          "year": 1978,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "other-live-action-series-005",
+          "title": "Mutant X",
+          "years": "2001–2004",
+          "year": 2001,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "other-live-action-series-006",
+          "title": "Blade: The Series",
+          "years": "2006",
+          "year": 2006,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "tv-movies-and-pilots",
+      "name": "TV Movies and Pilots",
+      "kind": "special",
+      "items": [
+        {
+          "id": "tv-movies-and-pilots-001",
+          "title": "Spider-Man, pilot",
+          "years": "1977",
+          "year": 1977,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "tv-movies-and-pilots-002",
+          "title": "The Incredible Hulk, pilot",
+          "years": "1977",
+          "year": 1977,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "tv-movies-and-pilots-003",
+          "title": "The Return of the Incredible Hulk",
+          "years": "1977",
+          "year": 1977,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "tv-movies-and-pilots-004",
+          "title": "Dr. Strange",
+          "years": "1978",
+          "year": 1978,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "tv-movies-and-pilots-005",
+          "title": "Spider-Man Strikes Back",
+          "years": "1978",
+          "year": 1978,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "tv-movies-and-pilots-006",
+          "title": "Captain America",
+          "years": "1979",
+          "year": 1979,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "tv-movies-and-pilots-007",
+          "title": "Captain America II: Death Too Soon",
+          "years": "1979",
+          "year": 1979,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "tv-movies-and-pilots-008",
+          "title": "Spider-Man: The Dragon's Challenge",
+          "years": "1981",
+          "year": 1981,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "tv-movies-and-pilots-009",
+          "title": "The Incredible Hulk Returns",
+          "years": "1988",
+          "year": 1988,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "tv-movies-and-pilots-010",
+          "title": "The Trial of the Incredible Hulk",
+          "years": "1989",
+          "year": 1989,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "tv-movies-and-pilots-011",
+          "title": "The Death of the Incredible Hulk",
+          "years": "1990",
+          "year": 1990,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "tv-movies-and-pilots-012",
+          "title": "Power Pack, pilot",
+          "years": "1991",
+          "year": 1991,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "tv-movies-and-pilots-013",
+          "title": "Generation X",
+          "years": "1996",
+          "year": 1996,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        },
+        {
+          "id": "tv-movies-and-pilots-014",
+          "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+          "years": "1998",
+          "year": 1998,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 14
+        }
+      ]
+    },
+    {
+      "id": "abc-netflix-hulu-and-freeform",
+      "name": "ABC, Netflix, Hulu and Freeform",
+      "kind": "series",
+      "items": [
+        {
+          "id": "abc-netflix-hulu-and-freeform-001",
+          "title": "Agents of S.H.I.E.L.D.",
+          "years": "2013–2020",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-002",
+          "title": "Agent Carter",
+          "years": "2015–2016",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-003",
+          "title": "Daredevil",
+          "years": "2015–2018",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-004",
+          "title": "Jessica Jones",
+          "years": "2015–2019",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-005",
+          "title": "Luke Cage",
+          "years": "2016–2018",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-006",
+          "title": "Iron Fist",
+          "years": "2017–2018",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-007",
+          "title": "The Defenders",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-008",
+          "title": "The Punisher",
+          "years": "2017–2019",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-009",
+          "title": "Inhumans",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-010",
+          "title": "Runaways",
+          "years": "2017–2019",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-011",
+          "title": "Cloak & Dagger",
+          "years": "2018–2019",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "abc-netflix-hulu-and-freeform-012",
+          "title": "Helstrom",
+          "years": "2020",
+          "year": 2020,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        }
+      ]
+    },
+    {
+      "id": "animated-series",
+      "name": "Animated Series",
+      "kind": "series",
+      "items": [
+        {
+          "id": "animated-series-001",
+          "title": "The Marvel Super Heroes",
+          "years": "1966",
+          "year": 1966,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "animated-series-002",
+          "title": "Fantastic Four",
+          "years": "1967–1968",
+          "year": 1967,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "animated-series-003",
+          "title": "Spider-Man",
+          "years": "1967–1970",
+          "year": 1967,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "animated-series-004",
+          "title": "The New Fantastic Four",
+          "years": "1978",
+          "year": 1978,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "animated-series-005",
+          "title": "Spider-Woman",
+          "years": "1979–1980",
+          "year": 1979,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "animated-series-006",
+          "title": "Spider-Man",
+          "years": "1981–1982",
+          "year": 1981,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "animated-series-007",
+          "title": "Spider-Man and His Amazing Friends",
+          "years": "1981–1983",
+          "year": 1981,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "animated-series-008",
+          "title": "The Incredible Hulk",
+          "years": "1982–1983",
+          "year": 1982,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "animated-series-009",
+          "title": "X-Men: The Animated Series",
+          "years": "1992–1997",
+          "year": 1992,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "animated-series-010",
+          "title": "Iron Man",
+          "years": "1994–1996",
+          "year": 1994,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "animated-series-011",
+          "title": "Fantastic Four",
+          "years": "1994–1996",
+          "year": 1994,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "animated-series-012",
+          "title": "Spider-Man: The Animated Series",
+          "years": "1994–1998",
+          "year": 1994,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "animated-series-013",
+          "title": "The Incredible Hulk",
+          "years": "1996–1997",
+          "year": 1996,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        },
+        {
+          "id": "animated-series-014",
+          "title": "Silver Surfer",
+          "years": "1998",
+          "year": 1998,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 14
+        },
+        {
+          "id": "animated-series-015",
+          "title": "Spider-Man Unlimited",
+          "years": "1999–2001",
+          "year": 1999,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 15
+        },
+        {
+          "id": "animated-series-016",
+          "title": "The Avengers: United They Stand",
+          "years": "1999–2000",
+          "year": 1999,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 16
+        },
+        {
+          "id": "animated-series-017",
+          "title": "X-Men: Evolution",
+          "years": "2000–2003",
+          "year": 2000,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 17
+        },
+        {
+          "id": "animated-series-018",
+          "title": "Spider-Man: The New Animated Series",
+          "years": "2003",
+          "year": 2003,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 18
+        },
+        {
+          "id": "animated-series-019",
+          "title": "Fantastic Four: World's Greatest Heroes",
+          "years": "2006–2007",
+          "year": 2006,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 19
+        },
+        {
+          "id": "animated-series-020",
+          "title": "The Spectacular Spider-Man",
+          "years": "2008–2009",
+          "year": 2008,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 20
+        },
+        {
+          "id": "animated-series-021",
+          "title": "Wolverine and the X-Men",
+          "years": "2008–2009",
+          "year": 2008,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 21
+        },
+        {
+          "id": "animated-series-022",
+          "title": "Iron Man: Armored Adventures",
+          "years": "2009–2012",
+          "year": 2009,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 22
+        },
+        {
+          "id": "animated-series-023",
+          "title": "The Super Hero Squad Show",
+          "years": "2009–2011",
+          "year": 2009,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 23
+        },
+        {
+          "id": "animated-series-024",
+          "title": "The Avengers: Earth's Mightiest Heroes",
+          "years": "2010–2012",
+          "year": 2010,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 24
+        },
+        {
+          "id": "animated-series-025",
+          "title": "Ultimate Spider-Man",
+          "years": "2012–2017",
+          "year": 2012,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 25
+        },
+        {
+          "id": "animated-series-026",
+          "title": "Avengers Assemble",
+          "years": "2013–2019",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 26
+        },
+        {
+          "id": "animated-series-027",
+          "title": "Hulk and the Agents of S.M.A.S.H.",
+          "years": "2013–2015",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 27
+        },
+        {
+          "id": "animated-series-028",
+          "title": "Guardians of the Galaxy",
+          "years": "2015–2019",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 28
+        },
+        {
+          "id": "animated-series-029",
+          "title": "Marvel's Spider-Man",
+          "years": "2017–2020",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 29
+        },
+        {
+          "id": "animated-series-030",
+          "title": "M.O.D.O.K.",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 30
+        },
+        {
+          "id": "animated-series-031",
+          "title": "Hit-Monkey",
+          "years": "2021–2024",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 31
+        },
+        {
+          "id": "animated-series-032",
+          "title": "Spidey and His Amazing Friends",
+          "years": "2021–",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": true,
+          "order": 32
+        },
+        {
+          "id": "animated-series-033",
+          "title": "Moon Girl and Devil Dinosaur",
+          "years": "2023–2025",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 33
+        },
+        {
+          "id": "animated-series-034",
+          "title": "X-Men '97",
+          "years": "2024–",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": true,
+          "order": 34
+        },
+        {
+          "id": "animated-series-035",
+          "title": "Iron Man and His Awesome Friends",
+          "years": "2025–",
+          "year": 2025,
+          "upcoming": false,
+          "ongoing": true,
+          "order": 35
+        }
+      ]
+    },
+    {
+      "id": "animated-movies-and-specials",
+      "name": "Animated Movies and Specials",
+      "kind": "special",
+      "items": [
+        {
+          "id": "animated-movies-and-specials-001",
+          "title": "Ultimate Avengers: The Movie",
+          "years": "2006",
+          "year": 2006,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "animated-movies-and-specials-002",
+          "title": "Ultimate Avengers 2: Rise of the Panther",
+          "years": "2006",
+          "year": 2006,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "animated-movies-and-specials-003",
+          "title": "The Invincible Iron Man",
+          "years": "2007",
+          "year": 2007,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "animated-movies-and-specials-004",
+          "title": "Doctor Strange: The Sorcerer Supreme",
+          "years": "2007",
+          "year": 2007,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "animated-movies-and-specials-005",
+          "title": "Next Avengers: Heroes of Tomorrow",
+          "years": "2008",
+          "year": 2008,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "animated-movies-and-specials-006",
+          "title": "Hulk Versus",
+          "years": "2009",
+          "year": 2009,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "animated-movies-and-specials-007",
+          "title": "Planet Hulk",
+          "years": "2010",
+          "year": 2010,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "animated-movies-and-specials-008",
+          "title": "Thor: Tales of Asgard",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "animated-movies-and-specials-009",
+          "title": "Iron Man: Rise of Technovore",
+          "years": "2013",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "animated-movies-and-specials-010",
+          "title": "Iron Man & Hulk: Heroes United",
+          "years": "2013",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "animated-movies-and-specials-011",
+          "title": "Avengers Confidential: Black Widow & Punisher",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "animated-movies-and-specials-012",
+          "title": "Iron Man & Captain America: Heroes United",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        },
+        {
+          "id": "animated-movies-and-specials-013",
+          "title": "Marvel Super Hero Adventures: Frost Fight!",
+          "years": "2015",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 13
+        },
+        {
+          "id": "animated-movies-and-specials-014",
+          "title": "Hulk: Where Monsters Dwell",
+          "years": "2016",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 14
+        },
+        {
+          "id": "animated-movies-and-specials-015",
+          "title": "Marvel Rising: Secret Warriors",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 15
+        },
+        {
+          "id": "animated-movies-and-specials-016",
+          "title": "Marvel Rising: Chasing Ghosts",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 16
+        },
+        {
+          "id": "animated-movies-and-specials-017",
+          "title": "Marvel Rising: Heart of Iron",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 17
+        },
+        {
+          "id": "animated-movies-and-specials-018",
+          "title": "Marvel Rising: Battle of the Bands",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 18
+        },
+        {
+          "id": "animated-movies-and-specials-019",
+          "title": "Marvel Rising: Operation Shuri",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 19
+        },
+        {
+          "id": "animated-movies-and-specials-020",
+          "title": "Marvel Rising: Playing with Fire",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 20
+        }
+      ]
+    },
+    {
+      "id": "animated-shorts",
+      "name": "Animated Shorts",
+      "kind": "special",
+      "items": [
+        {
+          "id": "animated-shorts-001",
+          "title": "Rocket & Groot",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "animated-shorts-002",
+          "title": "Ant-Man Shorts",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "animated-shorts-003",
+          "title": "Marvel Super Hero Adventures",
+          "years": "2017–2020",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "animated-shorts-004",
+          "title": "Marvel Rising: Initiation",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "animated-shorts-005",
+          "title": "Marvel Rising: Ultimate Comics",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "mcu-and-fox-extras",
+      "name": "MCU and Fox Extras",
+      "kind": "special",
+      "items": [
+        {
+          "id": "mcu-and-fox-extras-001",
+          "title": "The Consultant",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "mcu-and-fox-extras-002",
+          "title": "A Funny Thing Happened on the Way to Thor's Hammer",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "mcu-and-fox-extras-003",
+          "title": "Item 47",
+          "years": "2012",
+          "year": 2012,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "mcu-and-fox-extras-004",
+          "title": "Agent Carter, One-Shot",
+          "years": "2013",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "mcu-and-fox-extras-005",
+          "title": "All Hail the King",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "mcu-and-fox-extras-006",
+          "title": "Team Thor",
+          "years": "2016",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "mcu-and-fox-extras-007",
+          "title": "Agents of S.H.I.E.L.D.: Slingshot",
+          "years": "2016",
+          "year": 2016,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "mcu-and-fox-extras-008",
+          "title": "Team Thor: Part 2",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "mcu-and-fox-extras-009",
+          "title": "Deadpool: No Good Deed",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "mcu-and-fox-extras-010",
+          "title": "Team Darryl",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        },
+        {
+          "id": "mcu-and-fox-extras-011",
+          "title": "Once Upon a Deadpool",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 11
+        },
+        {
+          "id": "mcu-and-fox-extras-012",
+          "title": "Peter's To-Do List",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 12
+        }
+      ]
+    },
+    {
+      "id": "lego-marvel",
+      "name": "LEGO Marvel",
+      "kind": "special",
+      "items": [
+        {
+          "id": "lego-marvel-001",
+          "title": "Maximum Overload",
+          "years": "2013",
+          "year": 2013,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "lego-marvel-002",
+          "title": "Avengers Reassembled",
+          "years": "2015",
+          "year": 2015,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "lego-marvel-003",
+          "title": "Guardians of the Galaxy: The Thanos Threat",
+          "years": "2017",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "lego-marvel-004",
+          "title": "Black Panther: Trouble in Wakanda",
+          "years": "2018",
+          "year": 2018,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "lego-marvel-005",
+          "title": "Spider-Man: Vexed by Venom",
+          "years": "2019",
+          "year": 2019,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "lego-marvel-006",
+          "title": "Avengers: Climate Conundrum",
+          "years": "2020",
+          "year": 2020,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "lego-marvel-007",
+          "title": "Loki in Training",
+          "years": "2021",
+          "year": 2021,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 7
+        },
+        {
+          "id": "lego-marvel-008",
+          "title": "Time Twisted",
+          "years": "2022",
+          "year": 2022,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 8
+        },
+        {
+          "id": "lego-marvel-009",
+          "title": "Avengers: Code Red",
+          "years": "2023",
+          "year": 2023,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 9
+        },
+        {
+          "id": "lego-marvel-010",
+          "title": "Avengers: Mission Demolition",
+          "years": "2024",
+          "year": 2024,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 10
+        }
+      ]
+    },
+    {
+      "id": "marvel-anime-series",
+      "name": "Marvel Anime Series",
+      "kind": "series",
+      "items": [
+        {
+          "id": "marvel-anime-series-001",
+          "title": "Marvel Anime: Iron Man",
+          "years": "2010",
+          "year": 2010,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "marvel-anime-series-002",
+          "title": "Marvel Anime: Wolverine",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "marvel-anime-series-003",
+          "title": "Marvel Anime: X-Men",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "marvel-anime-series-004",
+          "title": "Marvel Anime: Blade",
+          "years": "2011",
+          "year": 2011,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "marvel-anime-series-005",
+          "title": "Marvel Disk Wars: The Avengers",
+          "years": "2014–2015",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "marvel-anime-series-006",
+          "title": "Marvel Future Avengers",
+          "years": "2017–2018",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "other-animation",
+      "name": "Other Animation",
+      "kind": "mixed",
+      "items": [
+        {
+          "id": "other-animation-001",
+          "title": "Dracula: Sovereign of the Damned",
+          "years": "1980",
+          "year": 1980,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "other-animation-002",
+          "title": "The Monster of Frankenstein",
+          "years": "1981",
+          "year": 1981,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "other-animation-003",
+          "title": "Pryde of the X-Men",
+          "years": "1989",
+          "year": 1989,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "other-animation-004",
+          "title": "Big Hero 6",
+          "years": "2014",
+          "year": 2014,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "other-animation-005",
+          "title": "Big Hero 6: The Series",
+          "years": "2017–2021",
+          "year": 2017,
+          "upcoming": false,
+          "ongoing": false,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "announced-for-2027-2028",
+      "name": "Announced for 2027–2028",
+      "kind": "upcoming",
+      "items": [
+        {
+          "id": "announced-for-2027-2028-001",
+          "title": "Your Friendly Neighborhood Spider-Man S2",
+          "years": "2027",
+          "year": 2027,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 1
+        },
+        {
+          "id": "announced-for-2027-2028-002",
+          "title": "Daredevil: Born Again S3",
+          "years": "2027",
+          "year": 2027,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 2
+        },
+        {
+          "id": "announced-for-2027-2028-003",
+          "title": "X-Men '97 S3",
+          "years": "2027",
+          "year": 2027,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 3
+        },
+        {
+          "id": "announced-for-2027-2028-004",
+          "title": "Marvel Zombies: The Winter Soldier",
+          "years": "2027",
+          "year": 2027,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 4
+        },
+        {
+          "id": "announced-for-2027-2028-005",
+          "title": "X-Men, untitled new film",
+          "years": "2028",
+          "year": 2028,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 5
+        },
+        {
+          "id": "announced-for-2027-2028-006",
+          "title": "Ghost Rider",
+          "years": "2028",
+          "year": 2028,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 6
+        },
+        {
+          "id": "announced-for-2027-2028-007",
+          "title": "Black Panther 3",
+          "years": "2028",
+          "year": 2028,
+          "upcoming": true,
+          "ongoing": false,
+          "order": 7
+        }
+      ]
+    }
+  ]
+}
